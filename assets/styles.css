@@ -621,6 +621,12 @@ button:focus-visible {
   white-space: nowrap;
 }
 
+.legend-stat--cooldown {
+  background: rgba(34, 211, 238, 0.12);
+  border-color: rgba(34, 211, 238, 0.32);
+  color: #cffafe;
+}
+
 .legend-entry__power {
   margin: 0;
   color: #e2e8f0;
