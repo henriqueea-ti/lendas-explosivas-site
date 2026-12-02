@@ -3,138 +3,218 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0f172a">
-  <meta name="description" content="Conheça Lendas Explosivas, um jogo de ação arcade para Android inspirado no folclore brasileiro.">
+  <meta name="theme-color" content="#071019">
+  <meta name="description" content="Conheça Lendas Explosivas, um jogo de ação arcade para Android inspirado nos clássicos de arena e explosivos, com personagens inesquecíveis do folclore brasileiro.">
+  <meta property="og:title" content="Lendas Explosivas — Jogo Oficial para Android">
+  <meta property="og:description" content="Ação arcade explosiva em arenas encantadas com Saci-Pererê, Curupira, Iara, Boitatá, Mula sem Cabeça, Boto-cor-de-rosa, Cuca e Lobisomem.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-keyart.jpg">
+  <link rel="icon" type="image/jpeg" href="assets/emblem-icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
   <title>Lendas Explosivas — Jogo Oficial</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #0f172a;
-      color: #f8fafc;
-      font-synthesis: none;
-      text-rendering: optimizeLegibility;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-width: 320px;
-      line-height: 1.65;
-      background: #0f172a;
-    }
-
-    a { color: #fbbf24; }
-    a:hover { color: #fde68a; }
-    a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 4px; }
-
-    .wrap {
-      width: min(100% - 2rem, 880px);
-      margin-inline: auto;
-    }
-
-    header {
-      padding: clamp(4rem, 12vw, 8rem) 0 3rem;
-      border-bottom: 1px solid #334155;
-    }
-
-    .eyebrow {
-      margin: 0 0 .75rem;
-      color: #fbbf24;
-      font-size: .85rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      max-width: 14ch;
-      margin: 0;
-      font-size: clamp(2.5rem, 8vw, 5rem);
-      line-height: 1.05;
-      letter-spacing: -.045em;
-    }
-
-    .intro {
-      max-width: 66ch;
-      margin: 1.5rem 0 0;
-      color: #cbd5e1;
-      font-size: clamp(1.05rem, 2.5vw, 1.25rem);
-    }
-
-    main { padding: 3rem 0 4rem; }
-
-    .card {
-      padding: clamp(1.5rem, 5vw, 2.5rem);
-      border: 1px solid #334155;
-      border-radius: 1rem;
-      background: #1e293b;
-    }
-
-    h2 { margin: 0 0 .75rem; font-size: 1.5rem; }
-    .card p { margin: 0; color: #cbd5e1; }
-    .legends {
-      margin: 1.25rem 0 0;
-      padding-left: 1.25rem;
-      color: #f8fafc;
-    }
-
-    .contact { margin-top: 1.25rem !important; }
-
-    footer {
-      padding: 1.5rem 0;
-      border-top: 1px solid #334155;
-      color: #cbd5e1;
-      font-size: .95rem;
-    }
-
-    footer .wrap {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: .75rem 1.5rem;
-    }
-
-    footer p { margin: 0; }
-
-    @media (max-width: 520px) {
-      footer .wrap { flex-direction: column; }
-    }
-  </style>
 </head>
 <body>
-  <header>
+  <nav class="site-nav" aria-label="Navegação principal">
+    <div class="wrap site-nav__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__icon" src="assets/emblem-icon.jpg" alt="Emblema oficial de Lendas Explosivas" width="40" height="40">
+        <span>Lendas Explosivas</span>
+      </a>
+      <ul class="nav-links">
+        <li class="hide-sm"><a href="#arena">A Arena</a></li>
+        <li><a href="#lendas">Lendas</a></li>
+        <li class="hide-sm"><a href="#suporte">Suporte</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">Jogo oficial para Android</p>
-      <h1>Lendas Explosivas</h1>
-      <p class="intro">Um jogo de ação arcade para Android inspirado nos clássicos de arena e explosivos, com personagens e criaturas inesquecíveis do folclore brasileiro.</p>
+      <div class="hero__stage">
+        <img
+          class="hero__bg"
+          src="assets/hero-keyart.jpg"
+          alt="Ilustração principal de Lendas Explosivas com Saci-Pererê, Curupira, Iara e Boitatá em batalha na arena encantada"
+          width="1600"
+          height="900"
+        >
+        <div class="hero__scrim" aria-hidden="true"></div>
+        <div class="hero__content">
+          <span class="badge"><span class="badge__dot" aria-hidden="true"></span> Jogo oficial para Android</span>
+          <h1>Lendas Explosivas</h1>
+          <p class="hero__intro">
+            Um jogo de ação arcade para Android inspirado nos clássicos de arena e explosivos, com personagens e criaturas inesquecíveis do folclore brasileiro.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#lendas">Conhecer as Lendas</a>
+            <a class="btn btn--secondary" href="#suporte">Suporte e Contato</a>
+          </div>
+          <div class="hero__meta">
+            <span><strong>8 Lendas</strong> jogáveis e lendárias</span>
+            <span><strong>Ação Arcade</strong> estratégica em arena</span>
+            <span><strong>Sem cadastro</strong> direto para jogar</span>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <section class="card" aria-labelledby="sobre">
-      <h2 id="sobre">Lendas do nosso folclore</h2>
-      <p>Prepare-se para partidas cheias de estratégia e ação ao lado de:</p>
-      <ul class="legends">
-        <li>Saci-Pererê e Curupira</li>
-        <li>Iara e Boitatá</li>
-        <li>Mula sem Cabeça e Boto-cor-de-rosa</li>
-        <li>Cuca e Lobisomem</li>
-      </ul>
+  <main>
+    <section class="section" id="arena" aria-labelledby="arena-titulo">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__eyebrow">Ação clássica de arena</p>
+          <h2 class="section__title" id="arena-titulo">Estratégia, explosões e magia na mata encantada</h2>
+          <p class="section__lead">
+            Abra caminhos entre ruínas antigas, colete cristais de poder e use o tempo perfeito para dominar cada partida explosiva.
+          </p>
+        </div>
+
+        <div class="showcase">
+          <div class="showcase__media">
+            <img
+              src="assets/arena-showcase.jpg"
+              alt="Visão isométrica da arena de Lendas Explosivas com caixas destrutíveis, bombas mágicas, explosões douradas e cristais de poder"
+              loading="lazy"
+              width="1280"
+              height="720"
+            >
+          </div>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <h3>Arenas cheias de ritmo</h3>
+              <p>Inspirado nos grandes clássicos de explosivos em grade, com partidas rápidas, tensas e cheias de reviravoltas.</p>
+            </li>
+            <li class="feature-item">
+              <h3>Poderes e cristais místicos</h3>
+              <p>Destrua obstáculos, desbloqueie melhorias de alcance e velocidade e crie combos explosivos para superar seus rivais.</p>
+            </li>
+            <li class="feature-item">
+              <h3>Folclore brasileiro em destaque</h3>
+              <p>Ambientação vibrante com matas encantadas, rios místicos e personagens icônicos da cultura brasileira.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section class="card" aria-labelledby="suporte" style="margin-top: 1.25rem">
-      <h2 id="suporte">Suporte e contato</h2>
-      <p>Precisa de ajuda ou quer falar com o desenvolvedor? Entre em contato pelo e-mail oficial:</p>
-      <p class="contact"><a href="mailto:henriqueelias2@gmail.com">henriqueelias2@gmail.com</a></p>
+    <section class="section" id="lendas" aria-labelledby="lendas-titulo">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__eyebrow">Elenco lendário</p>
+          <h2 class="section__title" id="lendas-titulo">Lendas do nosso folclore</h2>
+          <p class="section__lead">
+            Prepare-se para partidas cheias de estratégia e ação ao lado de oito figuras lendárias que trazem personalidade única para a arena:
+          </p>
+        </div>
+
+        <div class="legends-grid">
+          <article class="legend-card">
+            <div class="legend-card__art">
+              <img
+                src="assets/lenda-saci-curupira.jpg"
+                alt="Arte de Saci-Pererê com seu gorro vermelho e redemoinho ao lado do Curupira com cabelos de fogo"
+                loading="lazy"
+                width="1024"
+                height="768"
+              >
+              <span class="legend-card__tag">Guardiões da Mata</span>
+            </div>
+            <div class="legend-card__body">
+              <h3>Saci-Pererê e Curupira</h3>
+              <p>Agilidade imprevisível no meio do redemoinho combinada à fúria protetora das florestas encantadas.</p>
+            </div>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-card__art">
+              <img
+                src="assets/lenda-iara-boitata.jpg"
+                alt="Arte de Iara conjurando magia das águas ao lado do gigante Boitatá de chamas"
+                loading="lazy"
+                width="1024"
+                height="768"
+              >
+              <span class="legend-card__tag">Água &amp; Fogo</span>
+            </div>
+            <div class="legend-card__body">
+              <h3>Iara e Boitatá</h3>
+              <p>O poder místico das águas amazônicas encontra a serpente de fogo que ilumina e domina a arena.</p>
+            </div>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-card__art">
+              <img
+                src="assets/lenda-mula-boto.jpg"
+                alt="Arte da Mula sem Cabeça com chamas intensas ao lado do Boto-cor-de-rosa em aura brilhante"
+                loading="lazy"
+                width="1024"
+                height="768"
+              >
+              <span class="legend-card__tag">Chamas &amp; Encanto</span>
+            </div>
+            <div class="legend-card__body">
+              <h3>Mula sem Cabeça e Boto-cor-de-rosa</h3>
+              <p>Velocidade incandescente e charme misterioso prontos para virar qualquer confronto em segundos.</p>
+            </div>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-card__art">
+              <img
+                src="assets/lenda-cuca-lobisomem.jpg"
+                alt="Arte da Cuca conjurando energia esmeralda ao lado do Lobisomem sob a lua cheia"
+                loading="lazy"
+                width="1024"
+                height="768"
+              >
+              <span class="legend-card__tag">Sombras da Noite</span>
+            </div>
+            <div class="legend-card__body">
+              <h3>Cuca e Lobisomem</h3>
+              <p>Feitiços ardilosos e força selvagem sob a lua cheia para pressionar cada canto do tabuleiro.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="suporte" aria-labelledby="suporte-titulo">
+      <div class="wrap">
+        <div class="support-card">
+          <img
+            class="support-card__emblem"
+            src="assets/emblem-icon.jpg"
+            alt="Ícone de Lendas Explosivas"
+            loading="lazy"
+            width="72"
+            height="72"
+          >
+          <div>
+            <h2 id="suporte-titulo">Suporte e contato oficial</h2>
+            <p>Precisa de ajuda, quer enviar sugestões ou falar com o desenvolvedor? Entre em contato pelo nosso canal oficial de atendimento.</p>
+          </div>
+          <div class="support-card__actions">
+            <a class="btn btn--primary" href="mailto:henriqueelias2@gmail.com">Enviar e-mail</a>
+            <span class="support-card__email">henriqueelias2@gmail.com</span>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <p><a href="privacidade.html">Política de Privacidade</a></p>
-      <p>© 2026 Lendas Explosivas</p>
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p>© 2026 Lendas Explosivas. Todos os direitos reservados.</p>
+      <div class="site-footer__links">
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="mailto:henriqueelias2@gmail.com">Contato</a>
+      </div>
     </div>
   </footer>
 </body>
