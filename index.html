@@ -24,7 +24,7 @@
         <span>Lendas Explosivas</span>
       </a>
       <ul class="nav-links">
-        <li class="hide-sm"><a href="#gameplay">Gameplay</a></li>
+        <li><a href="#gameplay">Gameplay</a></li>
         <li><a href="#lendas">Lendas</a></li>
         <li class="hide-sm"><a href="#suporte">Suporte</a></li>
         <li><a href="privacidade.html">Privacidade</a></li>
@@ -77,11 +77,20 @@
         <div class="gameplay-grid">
           <article class="screen-card">
             <div class="screen-card__frame">
-              <img
-                src="assets/print-escolha-lendas.jpg"
-                alt="Tela real de seleção de personagens em Lendas Explosivas mostrando Saci, Curupira, Iara, Boitatá, Mula, Boto, Cuca e Lobisomem com atributos e poder especial"
-                loading="lazy"
+              <button
+                type="button"
+                class="screen-card__zoom"
+                data-zoom-src="assets/print-escolha-lendas.jpg"
+                data-zoom-caption="Tela de seleção das 8 lendas do folclore com atributos e poder especial"
+                aria-label="Ampliar imagem da tela de seleção de lendas"
               >
+                <img
+                  src="assets/print-escolha-lendas.jpg"
+                  alt="Tela real de seleção de personagens em Lendas Explosivas mostrando Saci, Curupira, Iara, Boitatá, Mula, Boto, Cuca e Lobisomem com atributos e poder especial"
+                  loading="lazy"
+                >
+                <span class="screen-card__zoom-hint" aria-hidden="true">Toque para ampliar</span>
+              </button>
             </div>
             <div class="screen-card__info">
               <span class="screen-card__pill">Seleção de Lendas</span>
@@ -99,11 +108,20 @@
 
           <article class="screen-card screen-card--reverse">
             <div class="screen-card__frame">
-              <img
-                src="assets/print-partida.jpg"
-                alt="Tela real de partida em Lendas Explosivas mostrando arena em grade com Saci-Pererê, Curupira, Boto, Cuca, Mula, poções de poder e controles de bomba e poder"
-                loading="lazy"
+              <button
+                type="button"
+                class="screen-card__zoom"
+                data-zoom-src="assets/print-partida.jpg"
+                data-zoom-caption="Partida em tempo real na arena com controles táteis de Bomba e Poder"
+                aria-label="Ampliar imagem da tela de partida em ação"
               >
+                <img
+                  src="assets/print-partida.jpg"
+                  alt="Tela real de partida em Lendas Explosivas mostrando arena em grade com Saci-Pererê, Curupira, Boto, Cuca, Mula, poções de poder e controles de bomba e poder"
+                  loading="lazy"
+                >
+                <span class="screen-card__zoom-hint" aria-hidden="true">Toque para ampliar</span>
+              </button>
             </div>
             <div class="screen-card__info">
               <span class="screen-card__pill">Partida em Ação</span>
@@ -381,5 +399,50 @@
       </div>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+    <div class="lightbox__inner">
+      <button type="button" class="lightbox__close" id="lightbox-close">Fechar ✕</button>
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var lightbox = document.getElementById("lightbox");
+      var lightboxImg = document.getElementById("lightbox-img");
+      var lightboxCaption = document.getElementById("lightbox-caption");
+      var closeBtn = document.getElementById("lightbox-close");
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        lightboxImg.src = "";
+        document.body.style.overflow = "";
+      }
+
+      document.querySelectorAll("[data-zoom-src]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          lightboxImg.src = btn.getAttribute("data-zoom-src");
+          var img = btn.querySelector("img");
+          lightboxImg.alt = img ? img.alt : "";
+          lightboxCaption.textContent = btn.getAttribute("data-zoom-caption") || "";
+          lightbox.classList.add("is-open");
+          document.body.style.overflow = "hidden";
+          closeBtn.focus();
+        });
+      });
+
+      closeBtn.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && lightbox.classList.contains("is-open")) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
